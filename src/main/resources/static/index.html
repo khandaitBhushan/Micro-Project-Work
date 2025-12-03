@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Student Manager</h2>
+
+    <input id="roll" placeholder="Roll No">
+    <input id="name" placeholder="Name">
+    <input id="email" placeholder="Email">
+    <input id="phone" placeholder="Phone">
+
+    <button onclick="add()">Add</button>
+    <button onclick="update()">Update</button>
+    <button onclick="del()">Delete</button>
+
+    <table>
+        <thead>
+        <tr><th>Roll No</th><th>Name</th><th>Email</th><th>Phone</th></tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
