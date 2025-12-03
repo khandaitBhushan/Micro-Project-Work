@@ -1,6 +1,6 @@
 
 
-# ![Student Enrollment Form](./assets/student_form.png)
+# ![Student Enrollment Form](./src/assets/db_image.png)
 
 # Student Enrollment Form Project
 
@@ -138,4 +138,5 @@ mvn spring-boot:run
 * Responsive UI for mobile devices.
 
 ---
+
 
